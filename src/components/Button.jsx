@@ -2,9 +2,9 @@ function Button({ text, onClick, variant }) {
   let bgClass = "bg-[#eae3dc] border-[#b4a597] text-[#434a59] text-2xl";
 
   if (variant === "blue") {
-    bgClass = "bg-[#647198] border-[#414e73] text-white text-xl uppercase";
+    bgClass = "bg-[#0000ff] border-[#414e73] text-white text-xl uppercase";
   } else if (variant === "red") {
-    bgClass = "bg-[#d03f2f] border-[#93261a] text-white text-xl";
+    bgClass = "bg-[#ff0000] border-[#93261a] text-white text-xl";
   }
   const isLarge = text === "RESET" || text === "=";
 
